@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: product-client
+  config:
+    import: optional:configserver:http://localhost:8888

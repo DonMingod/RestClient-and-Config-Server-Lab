@@ -1,0 +1,14 @@
+# Ignorar la carpeta config-repo que ya tiene su propio repositorio Git
+config-repo/
+
+# Archivos y carpetas comunes a ignorar
+target/
+.idea/
+*.iml
+*.class
+*.jar
+*.log
+.DS_Store
+.env
+node_modules/
+
